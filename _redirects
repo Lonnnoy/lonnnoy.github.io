@@ -1,3 +1,2 @@
 /401.html 200
 /admin/* 200! Role=admin
-/* 200! Role=admin
