@@ -1,5 +1,7 @@
-/401.html 200
-/admin/*  /401.html  401!
-/admin/*            Role=admin
-/*          /401.html  401!
-/*                  Role=admin
+/401.html                 200
+
+/*                       /:splat        200!   Role=admin
+/*                       /401.html       401!
+
+/admin/*                 /admin/:splat  200!   Role=admin
+/admin/*                 /401.html       401!
