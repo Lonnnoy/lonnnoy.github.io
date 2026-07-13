@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lonnnoy 的博客</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="index.html">Lonnnoy<span class="dot">.</span></a>
+    <nav class="nav">
+      <a href="index.html">首页</a>
+      <a href="about.html">关于</a>
+      <button id="theme-toggle" class="theme-toggle" aria-label="切换主题">深色</button>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <section class="hero">
+    <div class="avatar">L</div>
+    <h1>你好，我是 Lonnnoy</h1>
+    <p class="tagline">记录思考、技术与日常。这里是我的一方小天地。</p>
+  </section>
+
+  <section class="posts">
+    <h2 class="section-title">最新文章</h2>
+    <div id="post-list" class="post-list"></div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>© <span id="year"></span> Lonnnoy · 用静态网页搭建</p>
+  </div>
+</footer>
+
+<script src="assets/posts.js"></script>
+<script src="assets/main.js"></script>
+</body>
+</html>
