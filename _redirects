@@ -1,5 +1,19 @@
-/*                       /:splat        200!   Role=admin
-/*                       /401.html       401!
+# 登录页本身必须公开可访问（否则未登录永远进不去）
+/401.html  /401.html  200
 
-/admin/*                 /admin/:splat  200!   Role=admin
-/admin/*                 /401.html       401!
+# 内容路径：仅持有 viewer 或 admin 角色可见
+/  /index.html  200!  Role=viewer,admin
+/  /401.html  401!
+/about.html  /about.html  200!  Role=viewer,admin
+/about.html  /401.html  401!
+/assets/*  /assets/:splat  200!  Role=viewer,admin
+/assets/*  /401.html  401!
+/posts.json  /posts.json  200!  Role=viewer,admin
+/posts.json  /401.html  401!
+
+# 后台：仅 admin 角色可进
+/admin/*  /admin/:splat  200!  Role=admin
+/admin/*  /401.html  401!
+
+# 注意：/.netlify/identity/* 登录接口不要写进本文件，Netlify 会自动放行，
+# 否则注册/登录请求会被门禁拦截导致永远登不进去。
