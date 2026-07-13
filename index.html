@@ -9,11 +9,12 @@
 <body>
 <header class="site-header">
   <div class="container header-inner">
-    <a class="logo" href="index.html">Lonnnoy<span class="dot">.</span></a>
+    <a class="logo" href="#/">Lonnnoy<span class="dot">.</span></a>
     <nav class="nav">
-      <a href="index.html">首页</a>
+      <a href="#/">首页</a>
       <a href="about.html">关于</a>
       <button id="theme-toggle" class="theme-toggle" aria-label="切换主题">深色</button>
+      <span class="nav-identity" data-netlify-identity-menu></span>
     </nav>
   </div>
 </header>
@@ -28,16 +29,18 @@
   <section class="posts">
     <h2 class="section-title">最新文章</h2>
     <div id="post-list" class="post-list"></div>
+    <div id="post-view" class="article-wrap"></div>
   </section>
 </main>
 
 <footer class="site-footer">
   <div class="container">
-    <p>© <span id="year"></span> Lonnnoy · 用静态网页搭建</p>
+    <p>© <span id="year"></span> Lonnnoy · 私人博客</p>
   </div>
 </footer>
 
-<script src="assets/posts.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/marked@12/marked.min.js"></script>
+<script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
 <script src="assets/main.js"></script>
 </body>
 </html>

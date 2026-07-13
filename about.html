@@ -9,23 +9,24 @@
 <body>
 <header class="site-header">
   <div class="container header-inner">
-    <a class="logo" href="index.html">Lonnnoy<span class="dot">.</span></a>
+    <a class="logo" href="#/">Lonnnoy<span class="dot">.</span></a>
     <nav class="nav">
-      <a href="index.html">首页</a>
+      <a href="#/">首页</a>
       <a href="about.html">关于</a>
       <button id="theme-toggle" class="theme-toggle" aria-label="切换主题">深色</button>
+      <span class="nav-identity" data-netlify-identity-menu></span>
     </nav>
   </div>
 </header>
 
 <main class="container article-wrap">
-  <a class="back" href="index.html">← 返回首页</a>
+  <a class="back" href="#/">← 返回首页</a>
   <article class="post">
     <h1 class="post-heading">关于我</h1>
     <div class="post-body">
       <p>你好，我是 <strong>Lonnnoy</strong>。这是我的个人博客，用来记录我在技术、生活和思考中的一些片段。</p>
       <h2>这个博客是怎么搭的</h2>
-      <p>它完全由静态网页构成——HTML、CSS 和一点点 JavaScript，没有任何后端或数据库。好处是：可以免费托管在 GitHub Pages 上，也能挂到任意免费域名（比如 <code>.is-a.dev</code> 或 <code>.github.io</code>），而且打开飞快、几乎不会挂。</p>
+      <p>它完全由静态网页构成——HTML、CSS 和一点点 JavaScript，没有任何后端或数据库。托管在 Netlify 上，配合 Netlify Identity 做登录与访问控制，只有受邀成员才能访问。</p>
       <h2>你会在这里看到什么</h2>
       <ul>
         <li>技术踩坑与小结</li>
@@ -39,10 +40,11 @@
 
 <footer class="site-footer">
   <div class="container">
-    <p>© <span id="year"></span> Lonnnoy · 用静态网页搭建</p>
+    <p>© <span id="year"></span> Lonnnoy · 私人博客</p>
   </div>
 </footer>
 
+<script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
 <script src="assets/main.js"></script>
 </body>
 </html>

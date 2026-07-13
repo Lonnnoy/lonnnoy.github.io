@@ -1,0 +1,40 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "assets/uploads"
+public_folder: "/assets/uploads"
+
+collections:
+  - name: posts
+    label: "文章管理"
+    files:
+      - name: posts-index
+        label: "文章列表"
+        file: posts.json
+        fields:
+          - name: posts
+            label: "文章"
+            widget: list
+            summary: "{{fields.title}} ({{fields.date}})"
+            fields:
+              - name: slug
+                label: "URL 标识"
+                widget: string
+                hint: "英文，用于链接，如 hello-world。已发布的文章不要随意修改，否则旧链接会失效。"
+              - name: title
+                label: "标题"
+                widget: string
+              - name: date
+                label: "日期"
+                widget: datetime
+              - name: excerpt
+                label: "摘要"
+                widget: string
+              - name: tags
+                label: "标签"
+                widget: list
+                required: false
+              - name: body
+                label: "正文"
+                widget: markdown
